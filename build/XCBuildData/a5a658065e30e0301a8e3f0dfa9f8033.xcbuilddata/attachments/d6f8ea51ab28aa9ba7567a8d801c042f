@@ -1,0 +1,351 @@
+{
+  "" : {
+    "const-values" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/diabete- care-primary.swiftconstvalues",
+    "dependencies" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/diabete- care-primary.d",
+    "diagnostics" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/diabete- care-primary.dia",
+    "emit-module-dependencies" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/diabete- care-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/diabete- care-primary-emit-module.dia",
+    "pch" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/diabete- care-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/diabete- care-primary.swiftdeps"
+  },
+  "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/ContentView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/ContentView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/DesignSystem.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/DesignSystem.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/DesignSystem.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/DesignSystem.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Item.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/Item.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/Item.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/Item.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/CircadianGlucoseDial.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/CircadianGlucoseDial.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/CircadianGlucoseDial.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/CircadianGlucoseDial.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/DateTimePicker.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/DateTimePicker.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/DateTimePicker.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/DateTimePicker.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/GlassCards.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlassCards.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlassCards.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlassCards.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/GlucometerScanScreen.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucometerScanScreen.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucometerScanScreen.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucometerScanScreen.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/GlucometerScanView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucometerScanView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucometerScanView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucometerScanView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/GlucoseAuroraHeroCard.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucoseAuroraHeroCard.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucoseAuroraHeroCard.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucoseAuroraHeroCard.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/GlucoseValueDial.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucoseValueDial.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucoseValueDial.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucoseValueDial.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/GlucoseWaveOrbCard.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucoseWaveOrbCard.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucoseWaveOrbCard.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucoseWaveOrbCard.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/GlucoseWaveOrbView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucoseWaveOrbView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucoseWaveOrbView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucoseWaveOrbView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/GradientInsightCard.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GradientInsightCard.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GradientInsightCard.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GradientInsightCard.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/HealthRingSystemCard.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/HealthRingSystemCard.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/HealthRingSystemCard.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/HealthRingSystemCard.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/LogGlucoseButton.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/LogGlucoseButton.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/LogGlucoseButton.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/LogGlucoseButton.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/MealContextDial.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MealContextDial.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MealContextDial.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MealContextDial.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/MealContextSelector.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MealContextSelector.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MealContextSelector.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MealContextSelector.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/MealTypePillSelector.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MealTypePillSelector.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MealTypePillSelector.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MealTypePillSelector.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/OneStepGlucoseLoggerView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/OneStepGlucoseLoggerView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/OneStepGlucoseLoggerView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/OneStepGlucoseLoggerView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/QuickLogButton.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/QuickLogButton.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/QuickLogButton.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/QuickLogButton.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/SmartTimeDisplay.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/SmartTimeDisplay.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/SmartTimeDisplay.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/SmartTimeDisplay.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/TimeSelectionDial.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/TimeSelectionDial.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/TimeSelectionDial.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/TimeSelectionDial.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/TimelineEventBubble.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/TimelineEventBubble.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/TimelineEventBubble.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/TimelineEventBubble.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/TimelineEventModel.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/TimelineEventModel.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/TimelineEventModel.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/TimelineEventModel.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/TimelineRiverCard.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/TimelineRiverCard.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/TimelineRiverCard.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/TimelineRiverCard.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/TimelineRiverView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/TimelineRiverView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/TimelineRiverView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/TimelineRiverView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/TodaysGlucoseChartCard.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/TodaysGlucoseChartCard.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/TodaysGlucoseChartCard.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/TodaysGlucoseChartCard.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/VoiceInputScreen.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/VoiceInputScreen.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/VoiceInputScreen.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/VoiceInputScreen.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Components/VoiceLogView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/VoiceLogView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/VoiceLogView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/VoiceLogView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/FoodView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/FoodView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/FoodView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/FoodView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/GlucoseDataManager.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucoseDataManager.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucoseDataManager.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucoseDataManager.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/GlucoseView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucoseView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucoseView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/GlucoseView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/HealthMetricsDetailView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/HealthMetricsDetailView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/HealthMetricsDetailView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/HealthMetricsDetailView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/HomeView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/HomeView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/HomeView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/HomeView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Medication/Components/MedicationComponents.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationComponents.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationComponents.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationComponents.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Medication/MedicationDesignSystem.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationDesignSystem.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationDesignSystem.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationDesignSystem.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Medication/MedicationModels.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationModels.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationModels.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationModels.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Medication/Screens/AddMedicationFormView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/AddMedicationFormView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/AddMedicationFormView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/AddMedicationFormView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Medication/Screens/DrugDetailView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/DrugDetailView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/DrugDetailView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/DrugDetailView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Medication/Screens/MedicationDashboardView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationDashboardView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationDashboardView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationDashboardView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Medication/Screens/MedicationDetailView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationDetailView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationDetailView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationDetailView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Medication/Screens/MedicationEmptyStateView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationEmptyStateView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationEmptyStateView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationEmptyStateView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Medication/Screens/MedicationReminderView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationReminderView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationReminderView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationReminderView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Medication/Screens/MedicationScanView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationScanView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationScanView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationScanView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Medication/Screens/MedicationScheduleView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationScheduleView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationScheduleView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationScheduleView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Medication/Screens/MedicationSearchView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationSearchView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationSearchView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationSearchView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Medication/Screens/MedicationSuccessView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationSuccessView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationSuccessView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationSuccessView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/MedicationView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MedicationView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Nutrition/Components/NutritionComponents.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/NutritionComponents.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/NutritionComponents.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/NutritionComponents.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Nutrition/NutritionDesignSystem.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/NutritionDesignSystem.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/NutritionDesignSystem.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/NutritionDesignSystem.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Nutrition/NutritionModels.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/NutritionModels.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/NutritionModels.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/NutritionModels.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Nutrition/Screens/BarcodeScanView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/BarcodeScanView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/BarcodeScanView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/BarcodeScanView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Nutrition/Screens/BreakfastDailyView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/BreakfastDailyView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/BreakfastDailyView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/BreakfastDailyView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Nutrition/Screens/BreakfastView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/BreakfastView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/BreakfastView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/BreakfastView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Nutrition/Screens/DetailMenuView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/DetailMenuView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/DetailMenuView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/DetailMenuView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Nutrition/Screens/MealScanView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MealScanView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MealScanView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MealScanView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Nutrition/Screens/NutritionMenuView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/NutritionMenuView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/NutritionMenuView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/NutritionMenuView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Nutrition/Screens/SearchMenuView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/SearchMenuView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/SearchMenuView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/SearchMenuView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Nutrition/Screens/SuggestionsMenuView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/SuggestionsMenuView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/SuggestionsMenuView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/SuggestionsMenuView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/Nutrition/Screens/YourMealDetailView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/YourMealDetailView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/YourMealDetailView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/YourMealDetailView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/Views/UltrahumanInspiredComponents.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/UltrahumanInspiredComponents.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/UltrahumanInspiredComponents.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/UltrahumanInspiredComponents.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/diabete- care/Views/HeartRateDetailView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/HeartRateDetailView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/HeartRateDetailView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/HeartRateDetailView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/diabete- care/Views/ManageHealthMetricsView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/ManageHealthMetricsView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/ManageHealthMetricsView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/ManageHealthMetricsView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/diabete- care/Views/MetricsSelectionStore.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MetricsSelectionStore.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MetricsSelectionStore.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/MetricsSelectionStore.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/diabete- care/Views/StepsDetailView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/StepsDetailView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/StepsDetailView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/StepsDetailView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/diabete- care/diabete- care/Views/HeartRateHistoryView.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/HeartRateHistoryView.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/HeartRateHistoryView.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/HeartRateHistoryView.o"
+  },
+  "/Users/chaitanya/Documents/diabete- care/diabete- care/diabete__careApp.swift" : {
+    "index-unit-output-path" : "/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/diabete__careApp.o",
+    "llvm-bc" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/diabete__careApp.bc",
+    "object" : "/Users/chaitanya/Documents/diabete- care/build/diabete- care.build/Release/diabete- care.build/Objects-normal/arm64/diabete__careApp.o"
+  }
+}
